@@ -53,7 +53,7 @@ To maintain app development, we utilize the Google AdMob advertising network and
 
 ### 📬 İletişim / Contact Us
 Gizlilik politikamız veya uygulamamızla ilgili her türlü soru, öneri ve yasa gereği bildirimleriniz için bizimle iletişime geçebilirsiniz:  
-**E-posta / Email:** `yasinkaratas@example.com`  
+**E-posta / Email:** `karatas.y@gmail.com`  
 **GitHub Repository:** [hilal-data](https://github.com/yasinkaratas/hilal-data)
 
 ---
